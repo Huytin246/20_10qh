@@ -1142,8 +1142,8 @@
         function textCharLetterContent() {
             if (indexTextContent < textLetterP.length) {
                 textLetterContent.textContent += textLetterP[indexTextContent];
-                indexTextContent++;
-                setTimeout(indexTextContent, 1);
+                indexTextContent += 2 ;
+                setTimeout(indexTextContent, 2);
             }
             else {
                 clearInterval(timoutTextLetterContent)
